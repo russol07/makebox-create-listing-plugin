@@ -1,0 +1,29 @@
+{
+  "name": "makebox-create-listing",
+  "displayName": "Create Listing for Etsy",
+  "version": "0.1.0",
+  "description": "Create an Etsy listing from a photo and a few facts: title, 13 tags, full description and category, saved to your shop as a draft for you to check. Works for handmade items and digital downloads. Nothing goes live on its own.",
+  "author": {
+    "name": "MakeBox AI",
+    "email": "sales@makebox.ai",
+    "url": "https://makebox.ai"
+  },
+  "homepage": "https://makebox.ai/etsy-mcp",
+  "repository": "https://github.com/russol07/makebox-create-listing-plugin",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://makebox.ai/privacy",
+  "termsOfServiceUrl": "https://makebox.ai/terms",
+  "supportUrl": "https://makebox.ai/contact",
+  "keywords": [
+    "create etsy listing",
+    "etsy listing generator",
+    "etsy listing from photo",
+    "etsy draft",
+    "etsy description",
+    "etsy tags",
+    "digital product etsy",
+    "etsy listing",
+    "makebox"
+  ]
+}
