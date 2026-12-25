@@ -7,12 +7,17 @@ Turn a product photo and a few facts into a complete Etsy draft. You check every
 - **Start from a photo.** Claude writes the title, 13 tags and the description from what it can see and what you tell it.
 - **Get asked only for what is missing.** Price, packed size and other facts only you know are never guessed.
 - **List a digital product.** File formats, sizes and how the buyer gets the files are written clearly.
+- **Add options and sizes.** Price and stock for every combination.
+- **Add personalization.** A name, a choice or a photo from the buyer.
+- **Copy your own listing.** Reuse the facts and photos for a similar product, with new text.
+- **Write for Printify.** Title, tags and description for a print on demand product.
 
 ## Try it
 
 - "Create an Etsy listing from this photo. Ceramic, 12 oz, I make it myself."
 - "What facts are still missing before this can be an Etsy draft?"
 - "Make an Etsy listing for my printable planner, 5 PDF files."
+- "Add sizes S, M and L to my listing, L costs 4 dollars more."
 
 ## The window in the chat
 
@@ -20,7 +25,7 @@ The new listing with its text, tags and the facts that are still missing, which 
 
 ## What it changes
 
-Writing the text changes nothing. After you approve the listing, Claude creates one draft in your Etsy shop and reads it back. Quantity, who made it, when it was made, delivery profile and category come from your other listings unless you give them, and Claude shows you what was filled in. Buyers cannot see a draft. You publish it yourself on Etsy, or ask Claude to and approve that separately. Etsy may charge its listing fee when a listing is published.
+Writing the text changes nothing. After you approve the listing, Claude creates one draft in your Etsy shop and reads it back. Quantity, who made it, when it was made, delivery profile and category come from your other listings unless you give them, and Claude shows you what was filled in. Buyers cannot see a draft. You publish it yourself on Etsy, or ask Claude to and approve that separately. Etsy may charge its listing fee when a listing is published. Options and personalization can also be added to a listing that is already on Etsy, after you approve the full set. Text for a Printify product is saved in Printify, not on Etsy.
 
 The plugin connects to the MakeBox server at `https://mcp.makebox.ai/mcp`. That server also has tools this plugin does not use, such as deleting listings, changing shop settings, working with orders and using your MakeBox AI allowance. Claude can use them only if you ask for that work.
 
